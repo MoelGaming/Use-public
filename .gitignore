@@ -1,0 +1,52 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific state
+xcuserdata/
+*.xcuserstate
+
+# Build products
+build/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager generated data
+.build/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.p8
+*.p12
+*.mobileprovision
+
+# OpenCode local/session data if created inside repository
+.opencode/session/
+.opencode/cache/
+
+# Editor-specific
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Machine-local configuration and private planning
+opencode.json
+.opencode/plans/
+*.pem
+*.cer
+*.crt
+*.keystore
+*.jks
+*.sqlite
+*.sqlite3
+*.store
+*.store-*

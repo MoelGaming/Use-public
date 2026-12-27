@@ -1,0 +1,232 @@
+{
+  "recipeVersion": "2026.08.1",
+  "recipes": [
+    {
+      "id": "scrambled-eggs",
+      "title": "Røræg",
+      "summary": "Scrambled eggs from butter, eggs, and a pinch of salt.",
+      "servings": 1,
+      "imageAsset": null,
+      "steps": [
+        "Whisk the eggs with a pinch of salt.",
+        "Melt the butter in a pan over low heat.",
+        "Pour in the eggs and stir until softly set."
+      ],
+      "ingredients": [
+        { "key": "egg", "name": "Eggs", "kind": "count", "value": 2 },
+        { "key": "butter", "name": "Butter", "kind": "mass", "value": 10, "unit": "g" },
+        { "key": "salt", "name": "Salt" }
+      ]
+    },
+    {
+      "id": "pasta-al-pomodoro",
+      "title": "Pasta al Pomodoro",
+      "summary": "Classic tomato pasta from pantry staples.",
+      "servings": 2,
+      "imageAsset": null,
+      "steps": [
+        "Cook the pasta in salted water until al dente.",
+        "Sweat onion and garlic in olive oil.",
+        "Add tomatoes, simmer, then toss with the pasta."
+      ],
+      "ingredients": [
+        { "key": "pasta", "name": "Pasta", "kind": "mass", "value": 200, "unit": "g" },
+        { "key": "tomato", "name": "Tomatoes", "kind": "count", "value": 4 },
+        { "key": "onion", "name": "Onion", "kind": "count", "value": 1 },
+        { "key": "garlic", "name": "Garlic", "kind": "count", "value": 1 },
+        { "key": "olive oil", "name": "Olive oil", "kind": "volume", "value": 30, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "frikadeller",
+      "title": "Frikadeller",
+      "summary": "Danish pan-fried meatballs with onion.",
+      "servings": 4,
+      "imageAsset": null,
+      "steps": [
+        "Mix minced beef with grated onion and egg.",
+        "Shape small patties.",
+        "Fry in butter until golden and cooked through."
+      ],
+      "ingredients": [
+        { "key": "minced", "name": "Minced beef", "kind": "mass", "value": 500, "unit": "g" },
+        { "key": "onion", "name": "Onion", "kind": "count", "value": 1 },
+        { "key": "egg", "name": "Eggs", "kind": "count", "value": 1 },
+        { "key": "butter", "name": "Butter", "kind": "mass", "value": 25, "unit": "g" },
+        { "key": "salt", "name": "Salt" }
+      ]
+    },
+    {
+      "id": "kartoffelmos",
+      "title": "Kartoffelmos",
+      "summary": "Creamy mashed potatoes with butter and milk.",
+      "servings": 4,
+      "imageAsset": null,
+      "steps": [
+        "Boil the potatoes until tender.",
+        "Mash with butter and warm milk.",
+        "Season with salt."
+      ],
+      "ingredients": [
+        { "key": "potato", "name": "Potatoes", "kind": "mass", "value": 800, "unit": "g" },
+        { "key": "butter", "name": "Butter", "kind": "mass", "value": 40, "unit": "g" },
+        { "key": "milk", "name": "Milk", "kind": "volume", "value": 100, "unit": "ml" },
+        { "key": "salt", "name": "Salt" }
+      ]
+    },
+    {
+      "id": "chicken-and-rice",
+      "title": "Kylling og ris",
+      "summary": "One-pan chicken with rice and vegetables.",
+      "servings": 2,
+      "imageAsset": null,
+      "steps": [
+        "Brown the chicken in oil.",
+        "Add rice and stock, cover, and simmer.",
+        "Stir in vegetables for the last few minutes."
+      ],
+      "ingredients": [
+        { "key": "chicken", "name": "Chicken", "kind": "mass", "value": 300, "unit": "g" },
+        { "key": "rice", "name": "Rice", "kind": "mass", "value": 200, "unit": "g" },
+        { "key": "stock", "name": "Stock", "kind": "volume", "value": 500, "unit": "ml" },
+        { "key": "carrot", "name": "Carrots", "kind": "count", "value": 2 },
+        { "key": "oil", "name": "Oil", "kind": "volume", "value": 15, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "vegetable-stir-fry",
+      "title": "Veggie stir-fry",
+      "summary": "Quick stir-fried vegetables with soy and garlic.",
+      "servings": 2,
+      "imageAsset": null,
+      "steps": [
+        "Heat oil in a wok.",
+        "Stir-fry vegetables with garlic.",
+        "Finish with soy sauce."
+      ],
+      "ingredients": [
+        { "key": "broccoli", "name": "Broccoli", "kind": "count", "value": 1 },
+        { "key": "carrot", "name": "Carrots", "kind": "count", "value": 2 },
+        { "key": "bell pepper", "name": "Peppers", "kind": "count", "value": 1 },
+        { "key": "garlic", "name": "Garlic", "kind": "count", "value": 2 },
+        { "key": "soy sauce", "name": "Soy sauce", "kind": "volume", "value": 30, "unit": "ml" },
+        { "key": "oil", "name": "Oil", "kind": "volume", "value": 15, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "creamy-mushroom-pasta",
+      "title": "Svampepasta",
+      "summary": "Creamy mushroom pasta with a herb finish.",
+      "servings": 2,
+      "imageAsset": null,
+      "steps": [
+        "Sauté mushrooms in butter.",
+        "Add cream and let it thicken slightly.",
+        "Toss with cooked pasta and herbs."
+      ],
+      "ingredients": [
+        { "key": "pasta", "name": "Pasta", "kind": "mass", "value": 200, "unit": "g" },
+        { "key": "mushroom", "name": "Mushrooms", "kind": "mass", "value": 250, "unit": "g" },
+        { "key": "cream", "name": "Cream", "kind": "volume", "value": 200, "unit": "ml" },
+        { "key": "butter", "name": "Butter", "kind": "mass", "value": 20, "unit": "g" },
+        { "key": "herbs", "name": "Fresh herbs" }
+      ]
+    },
+    {
+      "id": "tuna-pasta-salad",
+      "title": "Tunfiskpastasalat",
+      "summary": "Cold pasta salad with tuna, corn, and cucumber.",
+      "servings": 2,
+      "imageAsset": null,
+      "steps": [
+        "Cook and cool the pasta.",
+        "Mix with tuna, corn, and cucumber.",
+        "Dress with olive oil and lemon."
+      ],
+      "ingredients": [
+        { "key": "pasta", "name": "Pasta", "kind": "mass", "value": 250, "unit": "g" },
+        { "key": "tuna", "name": "Tuna", "kind": "mass", "value": 150, "unit": "g" },
+        { "key": "corn", "name": "Corn", "kind": "mass", "value": 150, "unit": "g" },
+        { "key": "cucumber", "name": "Cucumber", "kind": "count", "value": 1 },
+        { "key": "olive oil", "name": "Olive oil", "kind": "volume", "value": 15, "unit": "ml" },
+        { "key": "lemon", "name": "Lemon", "kind": "count", "value": 1 }
+      ]
+    },
+    {
+      "id": "salmon-with-potatoes",
+      "title": "Laks med kartofler",
+      "summary": "Baked salmon with boiled potatoes and lemon.",
+      "servings": 2,
+      "imageAsset": null,
+      "steps": [
+        "Boil the potatoes.",
+        "Season the salmon and bake until flaky.",
+        "Serve with a squeeze of lemon."
+      ],
+      "ingredients": [
+        { "key": "salmon", "name": "Salmon", "kind": "mass", "value": 300, "unit": "g" },
+        { "key": "potato", "name": "Potatoes", "kind": "mass", "value": 500, "unit": "g" },
+        { "key": "lemon", "name": "Lemon", "kind": "count", "value": 1 },
+        { "key": "salt", "name": "Salt" }
+      ]
+    },
+    {
+      "id": "chickpea-curry",
+      "title": "Kikærtecurry",
+      "summary": "Simple one-pot curry with chickpeas and tomatoes.",
+      "servings": 2,
+      "imageAsset": null,
+      "steps": [
+        "Sweat onion and garlic in oil.",
+        "Add tomatoes, chickpeas, and spices, then simmer.",
+        "Serve with rice."
+      ],
+      "ingredients": [
+        { "key": "chickpea", "name": "Chickpeas", "kind": "mass", "value": 400, "unit": "g" },
+        { "key": "tomato", "name": "Tomatoes", "kind": "count", "value": 4 },
+        { "key": "onion", "name": "Onion", "kind": "count", "value": 1 },
+        { "key": "garlic", "name": "Garlic", "kind": "count", "value": 2 },
+        { "key": "rice", "name": "Rice", "kind": "mass", "value": 200, "unit": "g" },
+        { "key": "oil", "name": "Oil", "kind": "volume", "value": 15, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "tomato-soup",
+      "title": "Tomatsuppe",
+      "summary": "Warming tomato soup with a splash of cream.",
+      "servings": 2,
+      "imageAsset": null,
+      "steps": [
+        "Sweat onion and garlic in oil.",
+        "Add tomatoes and stock, then blend.",
+        "Stir in cream and season."
+      ],
+      "ingredients": [
+        { "key": "tomato", "name": "Tomatoes", "kind": "mass", "value": 800, "unit": "g" },
+        { "key": "onion", "name": "Onion", "kind": "count", "value": 1 },
+        { "key": "garlic", "name": "Garlic", "kind": "count", "value": 1 },
+        { "key": "stock", "name": "Stock", "kind": "volume", "value": 500, "unit": "ml" },
+        { "key": "cream", "name": "Cream", "kind": "volume", "value": 100, "unit": "ml" },
+        { "key": "oil", "name": "Oil", "kind": "volume", "value": 15, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "cheese-omelette",
+      "title": "Osteomelet",
+      "summary": "Fluffy omelette filled with cheese.",
+      "servings": 1,
+      "imageAsset": null,
+      "steps": [
+        "Whisk the eggs.",
+        "Cook gently in butter.",
+        "Scatter cheese over, fold, and serve."
+      ],
+      "ingredients": [
+        { "key": "egg", "name": "Eggs", "kind": "count", "value": 3 },
+        { "key": "cheese", "name": "Cheese", "kind": "mass", "value": 40, "unit": "g" },
+        { "key": "butter", "name": "Butter", "kind": "mass", "value": 10, "unit": "g" },
+        { "key": "salt", "name": "Salt" }
+      ]
+    }
+  ]
+}
